@@ -578,7 +578,9 @@ class GameView @JvmOverloads constructor(
             selected = null; hintCells = emptyList()
             return
         }
-        if (piece != null && piece.player == engine.current &&
+        // A tap on a legal target always moves (even onto your own piece, which shoves it).
+        // Only a tap on another own piece that is NOT a target switches the selection.
+        if (cell !in hintCells && piece != null && piece.player == engine.current &&
             engine.legalMoveTargets(cell).isNotEmpty()
         ) {
             selected = cell
@@ -604,7 +606,9 @@ class GameView @JvmOverloads constructor(
         val sel = selected ?: return
         if (cell == sel) { mode = Mode.DASH_PIECE; selected = null; hintCells = dashablePieces(); return }
         val piece = engine.pieceAt(cell)
-        if (piece != null && piece.player == engine.current && engine.dashTargets(cell).isNotEmpty()) {
+        if (cell !in hintCells && piece != null && piece.player == engine.current &&
+            engine.dashTargets(cell).isNotEmpty()
+        ) {
             selected = cell
             hintCells = engine.dashTargets(cell)
             SoundManager.play(SoundManager.SELECT)

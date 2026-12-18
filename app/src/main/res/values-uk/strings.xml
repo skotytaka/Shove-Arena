@@ -7,7 +7,7 @@
     <string name="menu_vs_bot">Гра з ботом</string>
     <string name="menu_rules">Правила</string>
     <string name="menu_settings">Налаштування</string>
-    <string name="version_label">Beta 0.2.8 — skotytaka</string>
+    <string name="version_label">Beta 0.2.9 — skotytaka</string>
 
     <string name="difficulty_title">Складність бота</string>
     <string name="diff_easy">Легкий</string>

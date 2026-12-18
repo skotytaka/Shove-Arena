@@ -13,20 +13,20 @@
     </style>
 
     <style name="Widget.Shove.Button" parent="Widget.Material3.Button">
-        <item name="android:textSize">17sp</item>
+        <item name="android:textSize">15sp</item>
         <item name="android:textColor">@color/cream</item>
         <item name="backgroundTint">@color/wood</item>
-        <item name="cornerRadius">18dp</item>
-        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">46dp</item>
     </style>
 
     <style name="Widget.Shove.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
-        <item name="android:textSize">17sp</item>
+        <item name="android:textSize">15sp</item>
         <item name="android:textColor">@color/wood_dark</item>
         <item name="strokeColor">@color/wood</item>
         <item name="strokeWidth">2dp</item>
-        <item name="cornerRadius">18dp</item>
-        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">46dp</item>
     </style>
 
     <style name="ShapeAppearance.Shove.Circle" parent="">

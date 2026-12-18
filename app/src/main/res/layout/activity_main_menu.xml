@@ -47,32 +47,32 @@
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_two_players"
         style="@style/Widget.Shove.Button"
-        android:layout_width="match_parent"
+        android:layout_width="240dp"
         android:layout_height="wrap_content"
         android:text="@string/menu_two_players" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_vs_bot"
         style="@style/Widget.Shove.Button"
-        android:layout_width="match_parent"
+        android:layout_width="240dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:layout_marginTop="8dp"
         android:text="@string/menu_vs_bot" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_rules"
         style="@style/Widget.Shove.Button.Outlined"
-        android:layout_width="match_parent"
+        android:layout_width="240dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:layout_marginTop="8dp"
         android:text="@string/menu_rules" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_settings"
         style="@style/Widget.Shove.Button.Outlined"
-        android:layout_width="match_parent"
+        android:layout_width="240dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:layout_marginTop="8dp"
         android:text="@string/menu_settings" />
 
     <Space

@@ -11,8 +11,8 @@ android {
         applicationId = "com.romansgame.shove"
         minSdk = 24
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.2.8-beta"
+        versionCode = 2
+        versionName = "0.2.9-beta"
     }
 
     buildTypes {
